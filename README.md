@@ -1,0 +1,2 @@
+# tradai
+A Trading App
